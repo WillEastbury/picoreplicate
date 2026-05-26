@@ -1,0 +1,5 @@
+picoreplicate
+picoreplicate_test
+picoreplicate.o
+picoreplicate_api_test.o
+libpicoreplicate.a
